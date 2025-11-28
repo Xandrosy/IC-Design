@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Takes up to 5 inputs (2 ones bits, 2 two bits, and a carry one bit) and outputs the addition of all inputs.
 
 ## How to test
 
-Explain how to use your project
+Set the gates to high/low for every input to test the addition
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LEDs and a variable power source, such as a button.
